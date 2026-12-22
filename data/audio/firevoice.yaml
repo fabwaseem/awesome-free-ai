@@ -1,0 +1,24 @@
+id: firevoice
+name: FireVoice
+category: audio
+url: https://firevoice.fabwaseem.com
+summary: Open-source desktop app for text to speech, voice cloning, dictation and dubbing on your own computer.
+free_type: open-source
+limits: null
+access:
+- self-host
+- app
+commercial_use: null
+open_source:
+  license: MIT
+  repo: https://github.com/fabwaseem/firevoice
+tos: ok
+notes: Some optional downloadable speech models are non-commercial.
+affiliation: none
+status: unverified
+last_verified: null
+added: '2026-12-22'
+evidence:
+- url: https://github.com/fabwaseem/firevoice
+  quote: MIT license
+  checked: '2026-12-22'

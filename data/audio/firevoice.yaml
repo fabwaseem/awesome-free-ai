@@ -13,7 +13,8 @@ open_source:
   license: MIT
   repo: https://github.com/fabwaseem/firevoice
 tos: ok
-notes: Some optional downloadable speech models are non-commercial.
+notes: Maintainer disclosure — submitted by the app author. Some optional downloadable speech models are non-commercial.
+data_use: Speech, cleanup and voices run locally; no audio, text or files uploaded. Optional anonymous usage statistics can be turned off.
 affiliation: none
 status: unverified
 last_verified: null
@@ -21,4 +22,12 @@ added: '2026-12-22'
 evidence:
 - url: https://github.com/fabwaseem/firevoice
   quote: MIT license
+  checked: '2026-12-22'
+- url: https://firevoice.fabwaseem.com
+  quote: No audio, text or files uploaded
+  note: Local processing; no audio, text or files uploaded.
+  checked: '2026-12-22'
+- url: https://firevoice.fabwaseem.com
+  quote: "Anonymous usage statistics are optional: FireVoice asks once, and you can turn them off in Settings. Never your words."
+  note: Optional anonymous usage statistics.
   checked: '2026-12-22'
